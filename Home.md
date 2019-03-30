@@ -134,7 +134,7 @@ none
 
 <a name="Limitations"></a>
 # Limitations and potential enhancements
-* Main limitation is related to the partical coverage.
+* Main limitation is related to the partical coverage.    
 ** for instance, the legacy (and deprecated) library **Apache Commons HttpClient** is not covered as of now.    
 
 ## Release Notes
