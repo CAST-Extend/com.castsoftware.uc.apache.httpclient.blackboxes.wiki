@@ -20,13 +20,13 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This extension provides a blackbox file defining additional input methods not covered by the standard configuration. A partial coverage is provided for various methods of Apache Components Http Client library.
+This extension provides a blackbox file defining additional input methods not covered by the standard configuration. This extension provides a partial coverage for various methods of the Apache Components Client library.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your JEE application to analyses uses Apache Components Http Client to perform HTTP calls, and you want to enable User input check Data flow analyzer with accurate results for the all dataflow-computed quality rules.
+When your JEE application to analyses uses Apache Components Http Client to perform HTTP calls (and get response, to be considered as tainted input), and you want to enable User input check Data flow analyzer with accurate results for the dataflow-computed quality rules.
 
-How can one notice such a configuration is required ?
+How can one notice such a configuration is required ?     
 In case of Maven project files, the following dependency is found in pom.xml:    
 ```xml
 <dependency>    
@@ -36,7 +36,7 @@ In case of Maven project files, the following dependency is found in pom.xml:
 </dependency>
 ``` 
 
-Inside the Java source code, the following import is made:    
+Inside the Java source code, the following import are made:    
 ```java
 import org.apache.http.HttpEntity;
 import org.apache.http.HttpResponse;
@@ -112,7 +112,7 @@ As for any analysis, the following checks must be performed in order to ensure c
 1) Check that the custom blackbox named **`XXXXXXXXXXXXXX_2.1.0`** (version will vary) has been loaded correctly as follow:              
 
 
-
+TOBE copied from first log....
 
 
 
@@ -134,14 +134,14 @@ none
 
 <a name="Limitations"></a>
 # Limitations and potential enhancements
-
--    
+* Main limitation is related to the partical coverage.
+** for instance, the legacy (and deprecated) library **Apache Commons HttpClient** is not covered as of now.    
 
 ## Release Notes
 
 ## Version 2.1.0 Release Notes
 * Initial publication
-*  Define x target methods for classes X Y and Z
+* Defines 12 input methods for 2 classes, org.apache.http.impl.client.DefaultHttpClient and org.apache.http.client.fluent.Request.
 
 
 
