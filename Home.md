@@ -28,10 +28,10 @@ When your JEE application to analyses uses Apache Components Http Client to perf
 
 How can one notice such a configuration is required ?
 In case of Maven project files, the following dependency is found on pom.xml:     
-`<dependency>
-  <groupId>org.apache.httpcomponents</groupId>
-  <artifactId>httpclient</artifactId>
-  <version>4.5.8</version>
+`<dependency>    
+  <groupId>org.apache.httpcomponents</groupId>    
+  <artifactId>httpclient</artifactId>    
+  <version>4.5.8</version>    
 </dependency>`
   
 
@@ -47,7 +47,7 @@ In case of Maven project files, the following dependency is found on pom.xml:
 
 | Library name             | class package name                        | status                  |
 | -------------------------|:----------------------------------------- |:----------------------- |
-| TOBE                    | TOBE             | not yet defined  |         
+| TOBE                     | TOBE                                      | not yet defined  |         
    
 and more to come as soon as reported by observation in the field and systematic researches
 
