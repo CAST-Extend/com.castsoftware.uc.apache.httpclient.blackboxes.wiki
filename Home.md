@@ -27,13 +27,31 @@ This extension provides a blackbox file defining additional input methods not co
 When your JEE application to analyses uses Apache Components Http Client to perform HTTP calls, and you want to enable User input check Data flow analyzer with accurate results for the all dataflow-computed quality rules.
 
 How can one notice such a configuration is required ?
-In case of Maven project files, the following dependency is found on pom.xml:     
-`<dependency>    
+In case of Maven project files, the following dependency is found in pom.xml:    
+```xml
+<dependency>    
   <groupId>org.apache.httpcomponents</groupId>    
   <artifactId>httpclient</artifactId>    
   <version>4.5.8</version>    
-</dependency>`
-  
+</dependency>
+``` 
+
+Inside the Java source code, the following import is made:    
+```java
+import org.apache.http.HttpEntity;
+import org.apache.http.HttpResponse;
+import org.apache.http.client.ResponseHandler;
+import org.apache.http.client.methods.HttpPost;
+import org.apache.http.entity.StringEntity;
+import org.apache.http.impl.client.BasicResponseHandler;
+import org.apache.http.impl.client.DefaultHttpClient;
+
+or
+import org.apache.http.client.fluent.Request;    // fluent API
+or
+...
+``` 
+
 
 **List of supported libraries and classes** (partial support) for the last release :    
 
