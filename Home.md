@@ -65,7 +65,7 @@ or
 
 | Library name             | class package name                        | status                  |
 | -------------------------|:----------------------------------------- |:----------------------- |
-| TOBE                     | TOBE                                      | not yet defined  |         
+| Apache Commmons Http Client (end of life) | org.apache.commons.httpclient.HttpClient | not yet defined  |         
    
 and more to come as soon as reported by observation in the field and systematic researches
 
