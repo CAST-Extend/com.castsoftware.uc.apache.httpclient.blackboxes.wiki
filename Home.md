@@ -143,6 +143,9 @@ none
 * Initial publication
 * Defines 12 input methods for 2 classes, org.apache.http.impl.client.DefaultHttpClient and org.apache.http.client.fluent.Request.
 
+## Version 2.1.1 Release Notes
+* Fixed iconURL for display in Extension Downloader
+
 
 
 
