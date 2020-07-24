@@ -57,9 +57,10 @@ or
 
 | Library name             | class package name                        | promoted in AIP since V. |
 | -------------------------|:----------------------------------------- |:----------------------- |
-| Apache Http client           | org.apache.http.impl.client.DefaultHttpClient | not yet |     
-| Apache Http client fluent API| org.apache.http.client.fluent.Request         | not yet |   
+| Apache Http client           | org.apache.http.impl.client.DefaultHttpClient | 8.3.26 |     
+| Apache Http client fluent API| org.apache.http.client.fluent.Request         | 8.3.26 |   
 
+Since 8.3.26, the above classes' input methods have been defined in AIP (in on-the-fly rules). See AIPCORE-2346
 
 **Upside** (not yet implemented)
 
