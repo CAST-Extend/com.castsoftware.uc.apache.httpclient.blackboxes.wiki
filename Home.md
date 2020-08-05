@@ -20,7 +20,8 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This extension provides a blackbox file defining additional input methods not covered by the standard configuration. This extension provides a partial coverage for various methods of the Apache Components Client library.
+This extension provides a blackbox file defining additional input methods not covered by the standard configuration. This extension provides a partial coverage for various methods of the Apache Components Client library.   
+It has been integrated in AIP Core since AIP 8.3.26 (30 july 2020), so users of AIP 8.3.26 or above don't need to download and manage this extension.     
 
 <a name="situation"></a>
 # In what situation should you install this extension?
